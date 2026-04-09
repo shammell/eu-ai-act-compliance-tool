@@ -1,0 +1,116 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+node_modules
+dist
+dist-ssr
+target/
+.nuxt
+.output
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Tauri
+src-tauri/target/
+src-tauri/Cargo.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
+# Testing
+coverage
+.nyc_output
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary folders
+tmp
+temp
+*.tmp
+*.bak
+
+# Compiled files
+*.dll
+*.so
+*.dylib
+*.exe
+*.o
+*.obj
+
+# Sensitive files
+config/
+secret/
+keys/
+certificates/
+*.key
+*.pem
+*.crt
+*.cer
+
+# IDE specific
+.vs/
+*.tmproj
+nbproject/
+*.sublime-project
+*.sublime-workspace
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Large files that shouldn't be committed
+*.bin
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Database
+*.db
+*.db-journal
+
+# Cache directories
+.cache/
+node/.cache/
+
+# Rust/Cargo
+Cargo.lock
+target/
+*.rs.bk
